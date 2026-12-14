@@ -4,6 +4,8 @@ A versioned series: each folder is one step in building an AI chat program in Py
 
 Each version has its own write-up covering what it does, what broke, and what I learned.
 
+> Built while learning, with AI assistance: I directed it, ran it, debugged it, and wrote down what I learned. Later versions are typed by me and show my name in the history.
+
 | Version | What it does | Status |
 |---|---|---|
 | [v1-one-shot](v1-one-shot/) | Sends one question to the AI and prints one answer | Done |
